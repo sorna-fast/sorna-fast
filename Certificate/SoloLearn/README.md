@@ -4,6 +4,7 @@
 
 🔗 Certificate Inquiry Link:
 - [Coding-for-Data](https://www.sololearn.com/certificates/CC-WRLYUZIX)
+- [Introduction-to-LLMs](https://www.sololearn.com/en/certificates/CC-NSCKVTTP)
 - [Introduction-to-Python](https://www.sololearn.com/certificates/CC-V72DYKSA)
 - [Machine-Learning-for-Beginners](https://www.sololearn.com/certificates/CC-NNNX0SKE)
 - [Pythn-Developer](https://www.sololearn.com/certificates/CC-7BSOFXMQ)
