@@ -4,6 +4,7 @@
 
 🔗 Certificate Inquiry Link:
 - [Coding-for-Data](https://www.sololearn.com/certificates/CC-WRLYUZIX)
+- [Data-Analytics-with-AI](https://www.sololearn.com/en/certificates/CC-AMRIGDPR)
 - [Data-Literacy-with-AI](https://www.sololearn.com/certificates/CC-T2JNIAXC)
 - [Introduction-to-LLMs](https://www.sololearn.com/en/certificates/CC-NSCKVTTP)
 - [Introduction-to-Python](https://www.sololearn.com/certificates/CC-V72DYKSA)
@@ -12,4 +13,4 @@
 - [Visualize-Your-Data](https://www.sololearn.com/certificates/CC-YZBKTZSN)
 
 
-All links are directly connected to the official Daneshjooyar page 
+All links are directly connected to the official sololearn page 
