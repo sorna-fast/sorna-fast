@@ -19,6 +19,7 @@
 - [Excl-Teaining](https://www.daneshjooyar.com/cf/oPn4KjUJLs)
 - [FastApi](https://www.daneshjooyar.com/cf/SRO2ugZ3vU)
 - [Flask](https://www.daneshjooyar.com/cf/YdEQOh6pMr)
+- [front-end-training](https://www.daneshjooyar.com/cf/52GQCOotg7)
 - [Hardware-training](https://www.daneshjooyar.com/cf/hSKkYWrGen)
 - [html-css-training](https://www.daneshjooyar.com/cf/BN5d7UzuIV)
 - [implementation-of-information-systems](https://www.daneshjooyar.com/cf/Z3tvg41mpB)
