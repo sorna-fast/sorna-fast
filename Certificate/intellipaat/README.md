@@ -10,6 +10,7 @@
 - [Free-Logistic-Regression-with-Certificate](https://intellipaat.com/academy/certificate-link/?Yz00NTYyJnU9MjY0NjA1JmV4dD0x)
 - [Linear-Regression-Course](https://intellipaat.com/academy/certificate-link/?Yz00NTcwJnU9MjY0NjA1JmV4dD0x)
 - [Machine-Learning-Certification-Course](https://intellipaat.com/academy/certificate-link/?Yz00Njg4JnU9MjY0NjA1JmV4dD0x)
+- [NLP-Course](https://intellipaat.com/academy/certificate-link/?Yz00NDYzJnU9MjY0NjA1JmV4dD0x)
 - [Numpy-and-Scipy-Course](https://intellipaat.com/academy/certificate-link/?Yz00MzAwJnU9MjY0NjA1JmV4dD0x)
 - [Project-on-Mortality-Rate-Calculation-due](https://intellipaat.com/academy/certificate-link/?Yz00NjEyJnU9MjY0NjA1JmV4dD0x)
 - [Python-Certification-Course](https://intellipaat.com/academy/certificate-link/?Yz0xNTQzJnU9MjY0NjA1JmV4dD0x)
