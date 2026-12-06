@@ -18,7 +18,7 @@
 - [Python-Pandas-Course](https://intellipaat.com/academy/certificate-link/?Yz00MzM0JnU9MjY0NjA1JmV4dD0x)
 - [SQL-Certification-Course](https://intellipaat.com/academy/certificate-link/?Yz02MTkmdT0yNjQ2MDUmZXh0PTE=)
 - [Tensorflow-Course-with-ML](https://intellipaat.com/academy/certificate-link/?Yz00NTgxJnU9MjY0NjA1JmV4dD0x)
-
+- [Time-Series-Analysis-with-Machine-Learning](https://intellipaat.com/academy/certificate-link/?Yz00NjE3JnU9MjY0NjA1JmV4dD0x)
 
 
 All links are directly connected to the official intellipaat page 
