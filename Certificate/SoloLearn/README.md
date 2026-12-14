@@ -11,6 +11,7 @@
 - [Machine-Learning-for-Beginners](https://www.sololearn.com/certificates/CC-NNNX0SKE)
 - [Prompt-Engineering](https://www.sololearn.com/en/certificates/CC-X2AHZTO3)
 - [Pythn-Developer](https://www.sololearn.com/certificates/CC-7BSOFXMQ)
+- [Research-with-AI](https://www.sololearn.com/en/certificates/CC-0BTJREM6)
 - [Vibe-Coding](https://www.sololearn.com/en/certificates/CC-5MY47HHX)
 - [Visualize-Your-Data](https://www.sololearn.com/certificates/CC-YZBKTZSN)
 
