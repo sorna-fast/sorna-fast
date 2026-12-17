@@ -9,6 +9,7 @@
 - [Introduction-to-LLMs](https://www.sololearn.com/en/certificates/CC-NSCKVTTP)
 - [Introduction-to-Python](https://www.sololearn.com/certificates/CC-V72DYKSA)
 - [Machine-Learning-for-Beginners](https://www.sololearn.com/certificates/CC-NNNX0SKE)
+- [Project-Planning-with-AI](https://www.sololearn.com/certificates/CC-6FB37GEH)
 - [Prompt-Engineering](https://www.sololearn.com/en/certificates/CC-X2AHZTO3)
 - [Pythn-Developer](https://www.sololearn.com/certificates/CC-7BSOFXMQ)
 - [Research-with-AI](https://www.sololearn.com/en/certificates/CC-0BTJREM6)
