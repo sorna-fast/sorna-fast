@@ -15,6 +15,7 @@
 - [Research-with-AI](https://www.sololearn.com/en/certificates/CC-0BTJREM6)
 - [Vibe-Coding](https://www.sololearn.com/en/certificates/CC-5MY47HHX)
 - [Visualize-Your-Data](https://www.sololearn.com/certificates/CC-YZBKTZSN)
+- [Write-with-AI](https://www.sololearn.com/certificates/CC-ORRANFLS)
 
 
 All links are directly connected to the official sololearn page 
